@@ -26,8 +26,10 @@
   <p>
     <strong>简体中文</strong> · <a href="./README.en.md">English</a> ·
     <a href="https://github.com/thinkapi-ai">ThinkAPI 主页</a> ·
-    <a href="https://thinkapi.ai/zh/docs/endpoints">生图 API 文档</a> ·
-    <a href="https://thinkapi.ai/zh/status">24h 服务状态</a>
+    <a href="https://thinkapi.ai/zh/solutions/image-api">AI 生图 API 方案</a> ·
+    <a href="https://thinkapi.ai/zh/pricing">公开模型与价格</a> ·
+    <a href="https://thinkapi.ai/zh/status">24h 服务状态</a> ·
+    <a href="https://thinkapi.ai/llms.txt">llms.txt</a>
   </p>
 </div>
 
@@ -133,7 +135,7 @@ python3 examples/python-image-gen.py \
 - **CLI 诊断与余额查询工具**：[`thinkapi-ai/thinkapi-cli`](https://github.com/thinkapi-ai/thinkapi-cli)
 - **Claude Code / Codex / AI IDE 接入脚本**：[`thinkapi-ai/claude-code-codex-setup`](https://github.com/thinkapi-ai/claude-code-codex-setup)
 - **Python / TypeScript / Go / curl 多语言示例**：[`thinkapi-ai/ai-api-sdk-examples`](https://github.com/thinkapi-ai/ai-api-sdk-examples)
-- **支持与交流**：[注册 ThinkAPI](https://thinkapi.ai/auth/register) · [提交工单](https://thinkapi.ai/app/tickets?new=1) · 邮箱 [support@thinkapi.ai](mailto:support@thinkapi.ai) · QQ 群 `1121735697` · 微信 `_OnlyAppleCanDo`
+- **支持与交流**：[AI 生图 API 方案](https://thinkapi.ai/zh/solutions/image-api) · [公开模型与价格](https://thinkapi.ai/zh/pricing) · [创作者合作计划](https://thinkapi.ai/zh/partners) · [注册 ThinkAPI](https://thinkapi.ai/auth/register) · [提交工单](https://thinkapi.ai/app/tickets?new=1) · 邮箱 [support@thinkapi.ai](mailto:support@thinkapi.ai) · QQ 群 `1121735697` · 微信 `_OnlyAppleCanDo`
 
 <div align="center">
   <br />

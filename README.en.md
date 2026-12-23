@@ -26,8 +26,10 @@
   <p>
     <a href="./README.md">简体中文</a> · <strong>English</strong> ·
     <a href="https://github.com/thinkapi-ai">ThinkAPI Profile</a> ·
-    <a href="https://thinkapi.ai/en/docs/endpoints">API Docs</a> ·
-    <a href="https://thinkapi.ai/en/status">24h Status</a>
+    <a href="https://thinkapi.ai/en/solutions/image-api">Image API Solution</a> ·
+    <a href="https://thinkapi.ai/en/pricing">Public Pricing</a> ·
+    <a href="https://thinkapi.ai/en/status">24h Status</a> ·
+    <a href="https://thinkapi.ai/llms.txt">llms.txt</a>
   </p>
 </div>
 
@@ -56,6 +58,6 @@ See [`./examples/`](./examples/) for runnable ThinkAPI gateway examples:
 
 ## Links & Ecosystem
 
-- Register & API Keys: [thinkapi.ai/auth/register](https://thinkapi.ai/auth/register)
+- Image API & Pricing: [AI Image API Solution](https://thinkapi.ai/en/solutions/image-api) · [Public Models & Pricing](https://thinkapi.ai/en/pricing) · [Register](https://thinkapi.ai/auth/register) · [Partners](https://thinkapi.ai/en/partners) · [`llms.txt`](https://thinkapi.ai/llms.txt)
 - Open-Source Repos: [`thinkapi-ai`](https://github.com/thinkapi-ai/thinkapi-ai) · [`thinkapi-cli`](https://github.com/thinkapi-ai/thinkapi-cli) · [`claude-code-codex-setup`](https://github.com/thinkapi-ai/claude-code-codex-setup) · [`ai-api-sdk-examples`](https://github.com/thinkapi-ai/ai-api-sdk-examples)
 - Support: [support@thinkapi.ai](mailto:support@thinkapi.ai) · [Submit Ticket](https://thinkapi.ai/app/tickets?new=1)
