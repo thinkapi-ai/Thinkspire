@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="ThinkSpire — AI Creative Image Studio by ThinkAPI">
+  <defs>
+    <linearGradient id="ts-bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a1020"/>
+      <stop offset="55%" stop-color="#0f172d"/>
+      <stop offset="100%" stop-color="#111d3a"/>
+    </linearGradient>
+    <radialGradient id="ts-glow-blue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#315cf5" stop-opacity="0.36"/>
+      <stop offset="60%" stop-color="#0ea5e9" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#315cf5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ts-art-left" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="50%" stop-color="#283a66"/>
+      <stop offset="100%" stop-color="#1c2747"/>
+    </linearGradient>
+    <linearGradient id="ts-art-right" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#315cf5"/>
+      <stop offset="55%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="ts-badge-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4874ff"/>
+      <stop offset="100%" stop-color="#274fe6"/>
+    </linearGradient>
+    <pattern id="ts-grid-dark" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.025" stroke-width="1"/>
+    </pattern>
+    <clipPath id="ts-art-clip">
+      <rect x="644" y="96" width="464" height="148" rx="14"/>
+    </clipPath>
+    <filter id="ts-spark-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Card frame -->
+  <rect x="1" y="1" width="1198" height="338" rx="20" fill="url(#ts-bg-dark)" stroke="#1e2d52" stroke-width="1.5"/>
+  <rect x="2" y="2" width="1196" height="336" rx="19" fill="url(#ts-grid-dark)"/>
+  <circle cx="880" cy="170" r="240" fill="url(#ts-glow-blue)"/>
+
+  <!-- Brand pill -->
+  <g transform="translate(64, 42)">
+    <rect x="0" y="0" width="286" height="34" rx="17" fill="#162240" stroke="#263966" stroke-width="1"/>
+    <g transform="translate(12, 7) scale(0.72)">
+      <rect x="2.2" y="3.6" width="4.8" height="16.8" rx="1.5" fill="#4f7aff"/>
+      <rect x="9.4" y="12.6" width="6.2" height="4.0" rx="1.3" fill="#4f7aff"/>
+      <rect x="18.0" y="12.6" width="4.8" height="12.2" rx="1.5" fill="#4f7aff"/>
+      <path d="M20.4 1.0 C20.82 4.18 22.02 5.38 25.2 5.8 C22.02 6.22 20.82 7.42 20.4 10.6 C19.98 7.42 18.78 6.22 15.6 5.8 C18.78 5.38 19.98 4.18 20.4 1.0 Z" fill="#4fd1ff"/>
+    </g>
+    <text x="41" y="22" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700">ThinkSpire</text>
+    <text x="122" y="21.5" fill="#4e6596" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13">·</text>
+    <text x="135" y="22" fill="#7dd3fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500">thinkapi.ai/thinkspire</text>
+  </g>
+
+  <!-- Main hero typography -->
+  <text x="64" y="152" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="62" font-weight="800" letter-spacing="-2">ThinkSpire.</text>
+  <text x="66" y="194" fill="#d0dbf5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="19.5" font-weight="500">AI Creative Image Studio powered by ThinkAPI</text>
+  <text x="66" y="226" fill="#899cc7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="400">文生图 · 图生图 · 蒙版局部重绘 · 版本对比 · [变量]提示词配方</text>
+
+  <!-- Feature chips -->
+  <g transform="translate(64, 264)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">
+    <rect x="0" y="0" width="168" height="30" rx="15" fill="#15213e" stroke="#253864" stroke-width="1"/>
+    <circle cx="16" cy="15" r="3.5" fill="#4fd1ff"/>
+    <text x="28" y="19.5" fill="#c7d6f7">Text / Ref / Mask Edit</text>
+
+    <rect x="178" y="0" width="144" height="30" rx="15" fill="#15213e" stroke="#253864" stroke-width="1"/>
+    <circle cx="194" cy="15" r="3.5" fill="#4f7aff"/>
+    <text x="206" y="19.5" fill="#c7d6f7">Version Compare</text>
+
+    <rect x="332" y="0" width="140" height="30" rx="15" fill="#15213e" stroke="#253864" stroke-width="1"/>
+    <circle cx="348" cy="15" r="3.5" fill="#34d399"/>
+    <text x="360" y="19.5" fill="#c7d6f7">1-Click API JSON</text>
+  </g>
+
+  <!-- Right studio preview card -->
+  <rect x="624" y="40" width="504" height="260" rx="18" fill="#111b33" stroke="#253864" stroke-width="1.4"/>
+
+  <!-- Studio top bar -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', Inter, sans-serif" font-size="12" font-weight="600">
+    <rect x="644" y="56" width="64" height="26" rx="13" fill="#233663"/>
+    <text x="676" y="73" text-anchor="middle" fill="#ffffff">文生图</text>
+
+    <rect x="716" y="56" width="64" height="26" rx="13" fill="#162240" stroke="#253864" stroke-width="1"/>
+    <text x="748" y="73" text-anchor="middle" fill="#8ea4d6">图生图</text>
+
+    <rect x="788" y="56" width="76" height="26" rx="13" fill="#162240" stroke="#253864" stroke-width="1"/>
+    <text x="826" y="73" text-anchor="middle" fill="#8ea4d6">局部重绘</text>
+
+    <!-- Version badges -->
+    <rect x="976" y="56" width="38" height="26" rx="13" fill="#162240" stroke="#253864" stroke-width="1"/>
+    <text x="995" y="73" text-anchor="middle" fill="#8ea4d6">V1</text>
+    <rect x="1020" y="56" width="38" height="26" rx="13" fill="#162240" stroke="#253864" stroke-width="1"/>
+    <text x="1039" y="73" text-anchor="middle" fill="#8ea4d6">V2</text>
+    <rect x="1064" y="56" width="44" height="26" rx="13" fill="#315cf5"/>
+    <text x="1086" y="73" text-anchor="middle" fill="#ffffff">V3 ★</text>
+  </g>
+
+  <!-- Split before/after artwork preview -->
+  <g clip-path="url(#ts-art-clip)">
+    <!-- Left half (Before / Sketch) -->
+    <rect x="644" y="96" width="232" height="148" fill="url(#ts-art-left)"/>
+    <circle cx="740" cy="156" r="46" fill="none" stroke="#60a5fa" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="5 5"/>
+    <path d="M 644 220 Q 720 172 790 202 T 876 184 L 876 244 L 644 244 Z" fill="#334a80" fill-opacity="0.55"/>
+
+    <!-- Right half (After / Rendered AI Image) -->
+    <rect x="876" y="96" width="232" height="148" fill="url(#ts-art-right)"/>
+    <circle cx="984" cy="144" r="42" fill="#ffffff" fill-opacity="0.22"/>
+    <circle cx="984" cy="144" r="24" fill="#fef3c7" fill-opacity="0.72"/>
+    <path d="M 876 204 Q 950 156 1020 192 T 1108 168 L 1108 244 L 876 244 Z" fill="#0f172a" fill-opacity="0.42"/>
+    <path d="M 876 226 Q 942 190 1030 218 T 1108 206 L 1108 244 L 876 244 Z" fill="#0f172a" fill-opacity="0.68"/>
+  </g>
+
+  <!-- Slider divider & handle -->
+  <line x1="876" y1="96" x2="876" y2="244" stroke="#ffffff" stroke-opacity="0.92" stroke-width="2"/>
+  <circle cx="876" cy="170" r="14" fill="#0f172a" stroke="#ffffff" stroke-width="2"/>
+  <path d="M 872 166 L 868 170 L 872 174 M 880 166 L 884 170 L 880 174" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Before/After corner tags -->
+  <rect x="656" y="108" width="66" height="22" rx="11" fill="#0b1020" fill-opacity="0.75"/>
+  <text x="689" y="123" text-anchor="middle" fill="#cbd5f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="11" font-weight="600">Before</text>
+  <rect x="1030" y="108" width="66" height="22" rx="11" fill="#0b1020" fill-opacity="0.75"/>
+  <text x="1063" y="123" text-anchor="middle" fill="#7dd3fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="11" font-weight="600">After</text>
+
+  <!-- Prompt recipe footer bar inside preview card -->
+  <rect x="644" y="256" width="352" height="30" rx="10" fill="#162240" stroke="#253864" stroke-width="1"/>
+  <text x="658" y="275.5" fill="#9fb4e3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', Inter, sans-serif" font-size="12">配方：[主体] · [光线氛围] · [胶片 / 水墨 / 棚拍]</text>
+  <rect x="1006" y="256" width="102" height="30" rx="15" fill="url(#ts-badge-grad)"/>
+  <text x="1057" y="275.5" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', Inter, sans-serif" font-size="12" font-weight="600">✦ 开始生成</text>
+
+  <!-- Subtle glowing spark accent on top-right of card -->
+  <path d="M 1128 24 C 1129.3 33.5 1132.9 37.1 1142.4 38.4 C 1132.9 39.7 1129.3 43.3 1128 52.8 C 1126.7 43.3 1123.1 39.7 1113.6 38.4 C 1123.1 37.1 1126.7 33.5 1128 24 Z" fill="#4fd1ff" filter="url(#ts-spark-glow)"/>
+</svg>
